@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1335-minimum-difficulty-of-a-job-schedule](https://github.com/PritheevLingeswaran/leetcode/tree/master/1335-minimum-difficulty-of-a-job-schedule) |
 | [1340-jump-game-v](https://github.com/PritheevLingeswaran/leetcode/tree/master/1340-jump-game-v) |
 | [1345-jump-game-iv](https://github.com/PritheevLingeswaran/leetcode/tree/master/1345-jump-game-iv) |
+| [1354-construct-target-array-with-multiple-sums](https://github.com/PritheevLingeswaran/leetcode/tree/master/1354-construct-target-array-with-multiple-sums) |
 ## Greedy
 |  |
 | ------- |
@@ -35,4 +36,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1345-jump-game-iv](https://github.com/PritheevLingeswaran/leetcode/tree/master/1345-jump-game-iv) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [1354-construct-target-array-with-multiple-sums](https://github.com/PritheevLingeswaran/leetcode/tree/master/1354-construct-target-array-with-multiple-sums) |
 <!---LeetCode Topics End-->
