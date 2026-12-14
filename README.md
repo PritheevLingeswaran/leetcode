@@ -9,4 +9,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/PritheevLingeswaran/leetcode/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
+| [1326-minimum-number-of-taps-to-open-to-water-a-garden](https://github.com/PritheevLingeswaran/leetcode/tree/master/1326-minimum-number-of-taps-to-open-to-water-a-garden) |
+## Array
+|  |
+| ------- |
+| [1326-minimum-number-of-taps-to-open-to-water-a-garden](https://github.com/PritheevLingeswaran/leetcode/tree/master/1326-minimum-number-of-taps-to-open-to-water-a-garden) |
+## Greedy
+|  |
+| ------- |
+| [1326-minimum-number-of-taps-to-open-to-water-a-garden](https://github.com/PritheevLingeswaran/leetcode/tree/master/1326-minimum-number-of-taps-to-open-to-water-a-garden) |
 <!---LeetCode Topics End-->
