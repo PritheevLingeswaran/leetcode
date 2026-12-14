@@ -10,10 +10,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/PritheevLingeswaran/leetcode/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
 | [1326-minimum-number-of-taps-to-open-to-water-a-garden](https://github.com/PritheevLingeswaran/leetcode/tree/master/1326-minimum-number-of-taps-to-open-to-water-a-garden) |
+| [1335-minimum-difficulty-of-a-job-schedule](https://github.com/PritheevLingeswaran/leetcode/tree/master/1335-minimum-difficulty-of-a-job-schedule) |
 ## Array
 |  |
 | ------- |
 | [1326-minimum-number-of-taps-to-open-to-water-a-garden](https://github.com/PritheevLingeswaran/leetcode/tree/master/1326-minimum-number-of-taps-to-open-to-water-a-garden) |
+| [1335-minimum-difficulty-of-a-job-schedule](https://github.com/PritheevLingeswaran/leetcode/tree/master/1335-minimum-difficulty-of-a-job-schedule) |
 ## Greedy
 |  |
 | ------- |
