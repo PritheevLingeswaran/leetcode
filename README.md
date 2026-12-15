@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [1015-smallest-integer-divisible-by-k](https://github.com/PritheevLingeswaran/leetcode/tree/master/1015-smallest-integer-divisible-by-k) |
 | [1345-jump-game-iv](https://github.com/PritheevLingeswaran/leetcode/tree/master/1345-jump-game-iv) |
 ## Breadth-First Search
 |  |
@@ -54,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [1015-smallest-integer-divisible-by-k](https://github.com/PritheevLingeswaran/leetcode/tree/master/1015-smallest-integer-divisible-by-k) |
 | [1359-count-all-valid-pickup-and-delivery-options](https://github.com/PritheevLingeswaran/leetcode/tree/master/1359-count-all-valid-pickup-and-delivery-options) |
 | [1363-largest-multiple-of-three](https://github.com/PritheevLingeswaran/leetcode/tree/master/1363-largest-multiple-of-three) |
 ## Combinatorics
@@ -81,4 +83,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1004-max-consecutive-ones-iii](https://github.com/PritheevLingeswaran/leetcode/tree/master/1004-max-consecutive-ones-iii) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [1015-smallest-integer-divisible-by-k](https://github.com/PritheevLingeswaran/leetcode/tree/master/1015-smallest-integer-divisible-by-k) |
 <!---LeetCode Topics End-->
