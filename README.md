@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1014-best-sightseeing-pair](https://github.com/PritheevLingeswaran/leetcode/tree/master/1014-best-sightseeing-pair) |
 | [1024-video-stitching](https://github.com/PritheevLingeswaran/leetcode/tree/master/1024-video-stitching) |
+| [1027-longest-arithmetic-subsequence](https://github.com/PritheevLingeswaran/leetcode/tree/master/1027-longest-arithmetic-subsequence) |
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/PritheevLingeswaran/leetcode/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
 | [1326-minimum-number-of-taps-to-open-to-water-a-garden](https://github.com/PritheevLingeswaran/leetcode/tree/master/1326-minimum-number-of-taps-to-open-to-water-a-garden) |
 | [1335-minimum-difficulty-of-a-job-schedule](https://github.com/PritheevLingeswaran/leetcode/tree/master/1335-minimum-difficulty-of-a-job-schedule) |
@@ -24,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/PritheevLingeswaran/leetcode/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1014-best-sightseeing-pair](https://github.com/PritheevLingeswaran/leetcode/tree/master/1014-best-sightseeing-pair) |
 | [1024-video-stitching](https://github.com/PritheevLingeswaran/leetcode/tree/master/1024-video-stitching) |
+| [1027-longest-arithmetic-subsequence](https://github.com/PritheevLingeswaran/leetcode/tree/master/1027-longest-arithmetic-subsequence) |
 | [1326-minimum-number-of-taps-to-open-to-water-a-garden](https://github.com/PritheevLingeswaran/leetcode/tree/master/1326-minimum-number-of-taps-to-open-to-water-a-garden) |
 | [1335-minimum-difficulty-of-a-job-schedule](https://github.com/PritheevLingeswaran/leetcode/tree/master/1335-minimum-difficulty-of-a-job-schedule) |
 | [1340-jump-game-v](https://github.com/PritheevLingeswaran/leetcode/tree/master/1340-jump-game-v) |
@@ -47,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1015-smallest-integer-divisible-by-k](https://github.com/PritheevLingeswaran/leetcode/tree/master/1015-smallest-integer-divisible-by-k) |
+| [1027-longest-arithmetic-subsequence](https://github.com/PritheevLingeswaran/leetcode/tree/master/1027-longest-arithmetic-subsequence) |
 | [1345-jump-game-iv](https://github.com/PritheevLingeswaran/leetcode/tree/master/1345-jump-game-iv) |
 ## Breadth-First Search
 |  |
@@ -80,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1004-max-consecutive-ones-iii](https://github.com/PritheevLingeswaran/leetcode/tree/master/1004-max-consecutive-ones-iii) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/PritheevLingeswaran/leetcode/tree/master/1011-capacity-to-ship-packages-within-d-days) |
+| [1027-longest-arithmetic-subsequence](https://github.com/PritheevLingeswaran/leetcode/tree/master/1027-longest-arithmetic-subsequence) |
 ## Sliding Window
 |  |
 | ------- |
