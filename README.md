@@ -79,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1034-coloring-a-border](https://github.com/PritheevLingeswaran/leetcode/tree/master/1034-coloring-a-border) |
+| [1038-binary-search-tree-to-greater-sum-tree](https://github.com/PritheevLingeswaran/leetcode/tree/master/1038-binary-search-tree-to-greater-sum-tree) |
 | [1992-find-all-groups-of-farmland](https://github.com/PritheevLingeswaran/leetcode/tree/master/1992-find-all-groups-of-farmland) |
 ## Matrix
 |  |
@@ -111,4 +112,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1029-two-city-scheduling](https://github.com/PritheevLingeswaran/leetcode/tree/master/1029-two-city-scheduling) |
+## Tree
+|  |
+| ------- |
+| [1038-binary-search-tree-to-greater-sum-tree](https://github.com/PritheevLingeswaran/leetcode/tree/master/1038-binary-search-tree-to-greater-sum-tree) |
+## Binary Search Tree
+|  |
+| ------- |
+| [1038-binary-search-tree-to-greater-sum-tree](https://github.com/PritheevLingeswaran/leetcode/tree/master/1038-binary-search-tree-to-greater-sum-tree) |
+## Binary Tree
+|  |
+| ------- |
+| [1038-binary-search-tree-to-greater-sum-tree](https://github.com/PritheevLingeswaran/leetcode/tree/master/1038-binary-search-tree-to-greater-sum-tree) |
 <!---LeetCode Topics End-->
