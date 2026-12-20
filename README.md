@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1034-coloring-a-border](https://github.com/PritheevLingeswaran/leetcode/tree/master/1034-coloring-a-border) |
 | [1039-minimum-score-triangulation-of-polygon](https://github.com/PritheevLingeswaran/leetcode/tree/master/1039-minimum-score-triangulation-of-polygon) |
 | [1048-longest-string-chain](https://github.com/PritheevLingeswaran/leetcode/tree/master/1048-longest-string-chain) |
+| [1054-distant-barcodes](https://github.com/PritheevLingeswaran/leetcode/tree/master/1054-distant-barcodes) |
 | [1301-number-of-paths-with-max-score](https://github.com/PritheevLingeswaran/leetcode/tree/master/1301-number-of-paths-with-max-score) |
 | [1307-verbal-arithmetic-puzzle](https://github.com/PritheevLingeswaran/leetcode/tree/master/1307-verbal-arithmetic-puzzle) |
 | [1326-minimum-number-of-taps-to-open-to-water-a-garden](https://github.com/PritheevLingeswaran/leetcode/tree/master/1326-minimum-number-of-taps-to-open-to-water-a-garden) |
@@ -54,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1024-video-stitching](https://github.com/PritheevLingeswaran/leetcode/tree/master/1024-video-stitching) |
 | [1029-two-city-scheduling](https://github.com/PritheevLingeswaran/leetcode/tree/master/1029-two-city-scheduling) |
+| [1054-distant-barcodes](https://github.com/PritheevLingeswaran/leetcode/tree/master/1054-distant-barcodes) |
 | [1326-minimum-number-of-taps-to-open-to-water-a-garden](https://github.com/PritheevLingeswaran/leetcode/tree/master/1326-minimum-number-of-taps-to-open-to-water-a-garden) |
 | [1363-largest-multiple-of-three](https://github.com/PritheevLingeswaran/leetcode/tree/master/1363-largest-multiple-of-three) |
 ## Sorting
@@ -61,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1029-two-city-scheduling](https://github.com/PritheevLingeswaran/leetcode/tree/master/1029-two-city-scheduling) |
 | [1048-longest-string-chain](https://github.com/PritheevLingeswaran/leetcode/tree/master/1048-longest-string-chain) |
+| [1054-distant-barcodes](https://github.com/PritheevLingeswaran/leetcode/tree/master/1054-distant-barcodes) |
 | [1340-jump-game-v](https://github.com/PritheevLingeswaran/leetcode/tree/master/1340-jump-game-v) |
 | [1363-largest-multiple-of-three](https://github.com/PritheevLingeswaran/leetcode/tree/master/1363-largest-multiple-of-three) |
 ## Hash Table
@@ -69,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1015-smallest-integer-divisible-by-k](https://github.com/PritheevLingeswaran/leetcode/tree/master/1015-smallest-integer-divisible-by-k) |
 | [1027-longest-arithmetic-subsequence](https://github.com/PritheevLingeswaran/leetcode/tree/master/1027-longest-arithmetic-subsequence) |
 | [1048-longest-string-chain](https://github.com/PritheevLingeswaran/leetcode/tree/master/1048-longest-string-chain) |
+| [1054-distant-barcodes](https://github.com/PritheevLingeswaran/leetcode/tree/master/1054-distant-barcodes) |
 | [1345-jump-game-iv](https://github.com/PritheevLingeswaran/leetcode/tree/master/1345-jump-game-iv) |
 ## Breadth-First Search
 |  |
@@ -80,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [1054-distant-barcodes](https://github.com/PritheevLingeswaran/leetcode/tree/master/1054-distant-barcodes) |
 | [1354-construct-target-array-with-multiple-sums](https://github.com/PritheevLingeswaran/leetcode/tree/master/1354-construct-target-array-with-multiple-sums) |
 ## Math
 |  |
@@ -216,4 +221,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1048-longest-string-chain](https://github.com/PritheevLingeswaran/leetcode/tree/master/1048-longest-string-chain) |
+## Counting
+|  |
+| ------- |
+| [1054-distant-barcodes](https://github.com/PritheevLingeswaran/leetcode/tree/master/1054-distant-barcodes) |
 <!---LeetCode Topics End-->
