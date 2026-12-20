@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1039-minimum-score-triangulation-of-polygon](https://github.com/PritheevLingeswaran/leetcode/tree/master/1039-minimum-score-triangulation-of-polygon) |
 | [1048-longest-string-chain](https://github.com/PritheevLingeswaran/leetcode/tree/master/1048-longest-string-chain) |
 | [1054-distant-barcodes](https://github.com/PritheevLingeswaran/leetcode/tree/master/1054-distant-barcodes) |
+| [1073-adding-two-negabinary-numbers](https://github.com/PritheevLingeswaran/leetcode/tree/master/1073-adding-two-negabinary-numbers) |
 | [1301-number-of-paths-with-max-score](https://github.com/PritheevLingeswaran/leetcode/tree/master/1301-number-of-paths-with-max-score) |
 | [1307-verbal-arithmetic-puzzle](https://github.com/PritheevLingeswaran/leetcode/tree/master/1307-verbal-arithmetic-puzzle) |
 | [1326-minimum-number-of-taps-to-open-to-water-a-garden](https://github.com/PritheevLingeswaran/leetcode/tree/master/1326-minimum-number-of-taps-to-open-to-water-a-garden) |
@@ -90,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1015-smallest-integer-divisible-by-k](https://github.com/PritheevLingeswaran/leetcode/tree/master/1015-smallest-integer-divisible-by-k) |
+| [1073-adding-two-negabinary-numbers](https://github.com/PritheevLingeswaran/leetcode/tree/master/1073-adding-two-negabinary-numbers) |
 | [1307-verbal-arithmetic-puzzle](https://github.com/PritheevLingeswaran/leetcode/tree/master/1307-verbal-arithmetic-puzzle) |
 | [1359-count-all-valid-pickup-and-delivery-options](https://github.com/PritheevLingeswaran/leetcode/tree/master/1359-count-all-valid-pickup-and-delivery-options) |
 | [1363-largest-multiple-of-three](https://github.com/PritheevLingeswaran/leetcode/tree/master/1363-largest-multiple-of-three) |
