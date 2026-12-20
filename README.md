@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [1048-longest-string-chain](https://github.com/PritheevLingeswaran/leetcode/tree/master/1048-longest-string-chain) |
 | [1307-verbal-arithmetic-puzzle](https://github.com/PritheevLingeswaran/leetcode/tree/master/1307-verbal-arithmetic-puzzle) |
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/PritheevLingeswaran/leetcode/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
 | [1320-minimum-distance-to-type-a-word-using-two-fingers](https://github.com/PritheevLingeswaran/leetcode/tree/master/1320-minimum-distance-to-type-a-word-using-two-fingers) |
@@ -14,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1024-video-stitching](https://github.com/PritheevLingeswaran/leetcode/tree/master/1024-video-stitching) |
 | [1027-longest-arithmetic-subsequence](https://github.com/PritheevLingeswaran/leetcode/tree/master/1027-longest-arithmetic-subsequence) |
 | [1039-minimum-score-triangulation-of-polygon](https://github.com/PritheevLingeswaran/leetcode/tree/master/1039-minimum-score-triangulation-of-polygon) |
+| [1048-longest-string-chain](https://github.com/PritheevLingeswaran/leetcode/tree/master/1048-longest-string-chain) |
 | [1301-number-of-paths-with-max-score](https://github.com/PritheevLingeswaran/leetcode/tree/master/1301-number-of-paths-with-max-score) |
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/PritheevLingeswaran/leetcode/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
 | [1320-minimum-distance-to-type-a-word-using-two-fingers](https://github.com/PritheevLingeswaran/leetcode/tree/master/1320-minimum-distance-to-type-a-word-using-two-fingers) |
@@ -35,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1029-two-city-scheduling](https://github.com/PritheevLingeswaran/leetcode/tree/master/1029-two-city-scheduling) |
 | [1034-coloring-a-border](https://github.com/PritheevLingeswaran/leetcode/tree/master/1034-coloring-a-border) |
 | [1039-minimum-score-triangulation-of-polygon](https://github.com/PritheevLingeswaran/leetcode/tree/master/1039-minimum-score-triangulation-of-polygon) |
+| [1048-longest-string-chain](https://github.com/PritheevLingeswaran/leetcode/tree/master/1048-longest-string-chain) |
 | [1301-number-of-paths-with-max-score](https://github.com/PritheevLingeswaran/leetcode/tree/master/1301-number-of-paths-with-max-score) |
 | [1307-verbal-arithmetic-puzzle](https://github.com/PritheevLingeswaran/leetcode/tree/master/1307-verbal-arithmetic-puzzle) |
 | [1326-minimum-number-of-taps-to-open-to-water-a-garden](https://github.com/PritheevLingeswaran/leetcode/tree/master/1326-minimum-number-of-taps-to-open-to-water-a-garden) |
@@ -57,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1029-two-city-scheduling](https://github.com/PritheevLingeswaran/leetcode/tree/master/1029-two-city-scheduling) |
+| [1048-longest-string-chain](https://github.com/PritheevLingeswaran/leetcode/tree/master/1048-longest-string-chain) |
 | [1340-jump-game-v](https://github.com/PritheevLingeswaran/leetcode/tree/master/1340-jump-game-v) |
 | [1363-largest-multiple-of-three](https://github.com/PritheevLingeswaran/leetcode/tree/master/1363-largest-multiple-of-three) |
 ## Hash Table
@@ -64,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1015-smallest-integer-divisible-by-k](https://github.com/PritheevLingeswaran/leetcode/tree/master/1015-smallest-integer-divisible-by-k) |
 | [1027-longest-arithmetic-subsequence](https://github.com/PritheevLingeswaran/leetcode/tree/master/1027-longest-arithmetic-subsequence) |
+| [1048-longest-string-chain](https://github.com/PritheevLingeswaran/leetcode/tree/master/1048-longest-string-chain) |
 | [1345-jump-game-iv](https://github.com/PritheevLingeswaran/leetcode/tree/master/1345-jump-game-iv) |
 ## Breadth-First Search
 |  |
@@ -207,4 +212,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1349-maximum-students-taking-exam](https://github.com/PritheevLingeswaran/leetcode/tree/master/1349-maximum-students-taking-exam) |
+## Two Pointers
+|  |
+| ------- |
+| [1048-longest-string-chain](https://github.com/PritheevLingeswaran/leetcode/tree/master/1048-longest-string-chain) |
 <!---LeetCode Topics End-->
