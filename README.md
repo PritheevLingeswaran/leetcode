@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1349-maximum-students-taking-exam](https://github.com/PritheevLingeswaran/leetcode/tree/master/1349-maximum-students-taking-exam) |
 | [1359-count-all-valid-pickup-and-delivery-options](https://github.com/PritheevLingeswaran/leetcode/tree/master/1359-count-all-valid-pickup-and-delivery-options) |
 | [1363-largest-multiple-of-three](https://github.com/PritheevLingeswaran/leetcode/tree/master/1363-largest-multiple-of-three) |
+| [1411-number-of-ways-to-paint-n-3-grid](https://github.com/PritheevLingeswaran/leetcode/tree/master/1411-number-of-ways-to-paint-n-3-grid) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/PritheevLingeswaran/leetcode/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Array
 |  |
@@ -167,6 +168,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1042-flower-planting-with-no-adjacent](https://github.com/PritheevLingeswaran/leetcode/tree/master/1042-flower-planting-with-no-adjacent) |
+| [1411-number-of-ways-to-paint-n-3-grid](https://github.com/PritheevLingeswaran/leetcode/tree/master/1411-number-of-ways-to-paint-n-3-grid) |
 ## Backtracking
 |  |
 | ------- |
