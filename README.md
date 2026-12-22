@@ -51,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1354-construct-target-array-with-multiple-sums](https://github.com/PritheevLingeswaran/leetcode/tree/master/1354-construct-target-array-with-multiple-sums) |
 | [1363-largest-multiple-of-three](https://github.com/PritheevLingeswaran/leetcode/tree/master/1363-largest-multiple-of-three) |
 | [1992-find-all-groups-of-farmland](https://github.com/PritheevLingeswaran/leetcode/tree/master/1992-find-all-groups-of-farmland) |
+| [1995-count-special-quadruplets](https://github.com/PritheevLingeswaran/leetcode/tree/master/1995-count-special-quadruplets) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/PritheevLingeswaran/leetcode/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Greedy
 |  |
@@ -76,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1048-longest-string-chain](https://github.com/PritheevLingeswaran/leetcode/tree/master/1048-longest-string-chain) |
 | [1054-distant-barcodes](https://github.com/PritheevLingeswaran/leetcode/tree/master/1054-distant-barcodes) |
 | [1345-jump-game-iv](https://github.com/PritheevLingeswaran/leetcode/tree/master/1345-jump-game-iv) |
+| [1995-count-special-quadruplets](https://github.com/PritheevLingeswaran/leetcode/tree/master/1995-count-special-quadruplets) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -229,4 +231,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1054-distant-barcodes](https://github.com/PritheevLingeswaran/leetcode/tree/master/1054-distant-barcodes) |
+## Enumeration
+|  |
+| ------- |
+| [1995-count-special-quadruplets](https://github.com/PritheevLingeswaran/leetcode/tree/master/1995-count-special-quadruplets) |
 <!---LeetCode Topics End-->
