@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1307-verbal-arithmetic-puzzle](https://github.com/PritheevLingeswaran/leetcode/tree/master/1307-verbal-arithmetic-puzzle) |
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/PritheevLingeswaran/leetcode/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
 | [1320-minimum-distance-to-type-a-word-using-two-fingers](https://github.com/PritheevLingeswaran/leetcode/tree/master/1320-minimum-distance-to-type-a-word-using-two-fingers) |
+| [1416-restore-the-array](https://github.com/PritheevLingeswaran/leetcode/tree/master/1416-restore-the-array) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -26,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1359-count-all-valid-pickup-and-delivery-options](https://github.com/PritheevLingeswaran/leetcode/tree/master/1359-count-all-valid-pickup-and-delivery-options) |
 | [1363-largest-multiple-of-three](https://github.com/PritheevLingeswaran/leetcode/tree/master/1363-largest-multiple-of-three) |
 | [1411-number-of-ways-to-paint-n-3-grid](https://github.com/PritheevLingeswaran/leetcode/tree/master/1411-number-of-ways-to-paint-n-3-grid) |
+| [1416-restore-the-array](https://github.com/PritheevLingeswaran/leetcode/tree/master/1416-restore-the-array) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/PritheevLingeswaran/leetcode/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Array
 |  |
