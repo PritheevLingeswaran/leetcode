@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1048-longest-string-chain](https://github.com/PritheevLingeswaran/leetcode/tree/master/1048-longest-string-chain) |
+| [1079-letter-tile-possibilities](https://github.com/PritheevLingeswaran/leetcode/tree/master/1079-letter-tile-possibilities) |
 | [1307-verbal-arithmetic-puzzle](https://github.com/PritheevLingeswaran/leetcode/tree/master/1307-verbal-arithmetic-puzzle) |
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/PritheevLingeswaran/leetcode/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
 | [1320-minimum-distance-to-type-a-word-using-two-fingers](https://github.com/PritheevLingeswaran/leetcode/tree/master/1320-minimum-distance-to-type-a-word-using-two-fingers) |
@@ -78,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1027-longest-arithmetic-subsequence](https://github.com/PritheevLingeswaran/leetcode/tree/master/1027-longest-arithmetic-subsequence) |
 | [1048-longest-string-chain](https://github.com/PritheevLingeswaran/leetcode/tree/master/1048-longest-string-chain) |
 | [1054-distant-barcodes](https://github.com/PritheevLingeswaran/leetcode/tree/master/1054-distant-barcodes) |
+| [1079-letter-tile-possibilities](https://github.com/PritheevLingeswaran/leetcode/tree/master/1079-letter-tile-possibilities) |
 | [1345-jump-game-iv](https://github.com/PritheevLingeswaran/leetcode/tree/master/1345-jump-game-iv) |
 | [1995-count-special-quadruplets](https://github.com/PritheevLingeswaran/leetcode/tree/master/1995-count-special-quadruplets) |
 ## Breadth-First Search
@@ -176,6 +178,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Backtracking
 |  |
 | ------- |
+| [1079-letter-tile-possibilities](https://github.com/PritheevLingeswaran/leetcode/tree/master/1079-letter-tile-possibilities) |
 | [1307-verbal-arithmetic-puzzle](https://github.com/PritheevLingeswaran/leetcode/tree/master/1307-verbal-arithmetic-puzzle) |
 ## Bit Manipulation
 |  |
@@ -233,6 +236,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1054-distant-barcodes](https://github.com/PritheevLingeswaran/leetcode/tree/master/1054-distant-barcodes) |
+| [1079-letter-tile-possibilities](https://github.com/PritheevLingeswaran/leetcode/tree/master/1079-letter-tile-possibilities) |
 ## Enumeration
 |  |
 | ------- |
