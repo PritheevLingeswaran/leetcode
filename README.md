@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1054-distant-barcodes](https://github.com/PritheevLingeswaran/leetcode/tree/master/1054-distant-barcodes) |
 | [1073-adding-two-negabinary-numbers](https://github.com/PritheevLingeswaran/leetcode/tree/master/1073-adding-two-negabinary-numbers) |
 | [1090-largest-values-from-labels](https://github.com/PritheevLingeswaran/leetcode/tree/master/1090-largest-values-from-labels) |
+| [1091-shortest-path-in-binary-matrix](https://github.com/PritheevLingeswaran/leetcode/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1301-number-of-paths-with-max-score](https://github.com/PritheevLingeswaran/leetcode/tree/master/1301-number-of-paths-with-max-score) |
 | [1307-verbal-arithmetic-puzzle](https://github.com/PritheevLingeswaran/leetcode/tree/master/1307-verbal-arithmetic-puzzle) |
 | [1326-minimum-number-of-taps-to-open-to-water-a-garden](https://github.com/PritheevLingeswaran/leetcode/tree/master/1326-minimum-number-of-taps-to-open-to-water-a-garden) |
@@ -94,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0672-bulb-switcher-ii](https://github.com/PritheevLingeswaran/leetcode/tree/master/0672-bulb-switcher-ii) |
 | [1034-coloring-a-border](https://github.com/PritheevLingeswaran/leetcode/tree/master/1034-coloring-a-border) |
 | [1042-flower-planting-with-no-adjacent](https://github.com/PritheevLingeswaran/leetcode/tree/master/1042-flower-planting-with-no-adjacent) |
+| [1091-shortest-path-in-binary-matrix](https://github.com/PritheevLingeswaran/leetcode/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1345-jump-game-iv](https://github.com/PritheevLingeswaran/leetcode/tree/master/1345-jump-game-iv) |
 | [1992-find-all-groups-of-farmland](https://github.com/PritheevLingeswaran/leetcode/tree/master/1992-find-all-groups-of-farmland) |
 ## Heap (Priority Queue)
@@ -127,6 +129,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1034-coloring-a-border](https://github.com/PritheevLingeswaran/leetcode/tree/master/1034-coloring-a-border) |
+| [1091-shortest-path-in-binary-matrix](https://github.com/PritheevLingeswaran/leetcode/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1301-number-of-paths-with-max-score](https://github.com/PritheevLingeswaran/leetcode/tree/master/1301-number-of-paths-with-max-score) |
 | [1349-maximum-students-taking-exam](https://github.com/PritheevLingeswaran/leetcode/tree/master/1349-maximum-students-taking-exam) |
 | [1992-find-all-groups-of-farmland](https://github.com/PritheevLingeswaran/leetcode/tree/master/1992-find-all-groups-of-farmland) |
