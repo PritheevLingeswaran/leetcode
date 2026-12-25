@@ -87,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Breadth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/PritheevLingeswaran/leetcode/tree/master/0672-bulb-switcher-ii) |
 | [1034-coloring-a-border](https://github.com/PritheevLingeswaran/leetcode/tree/master/1034-coloring-a-border) |
 | [1042-flower-planting-with-no-adjacent](https://github.com/PritheevLingeswaran/leetcode/tree/master/1042-flower-planting-with-no-adjacent) |
 | [1345-jump-game-iv](https://github.com/PritheevLingeswaran/leetcode/tree/master/1345-jump-game-iv) |
@@ -99,6 +100,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/PritheevLingeswaran/leetcode/tree/master/0672-bulb-switcher-ii) |
 | [1015-smallest-integer-divisible-by-k](https://github.com/PritheevLingeswaran/leetcode/tree/master/1015-smallest-integer-divisible-by-k) |
 | [1073-adding-two-negabinary-numbers](https://github.com/PritheevLingeswaran/leetcode/tree/master/1073-adding-two-negabinary-numbers) |
 | [1307-verbal-arithmetic-puzzle](https://github.com/PritheevLingeswaran/leetcode/tree/master/1307-verbal-arithmetic-puzzle) |
@@ -111,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/PritheevLingeswaran/leetcode/tree/master/0672-bulb-switcher-ii) |
 | [1034-coloring-a-border](https://github.com/PritheevLingeswaran/leetcode/tree/master/1034-coloring-a-border) |
 | [1038-binary-search-tree-to-greater-sum-tree](https://github.com/PritheevLingeswaran/leetcode/tree/master/1038-binary-search-tree-to-greater-sum-tree) |
 | [1042-flower-planting-with-no-adjacent](https://github.com/PritheevLingeswaran/leetcode/tree/master/1042-flower-planting-with-no-adjacent) |
@@ -188,6 +191,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/PritheevLingeswaran/leetcode/tree/master/0672-bulb-switcher-ii) |
 | [1349-maximum-students-taking-exam](https://github.com/PritheevLingeswaran/leetcode/tree/master/1349-maximum-students-taking-exam) |
 ## Bitmask
 |  |
