@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/PritheevLingeswaran/leetcode/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
 | [1320-minimum-distance-to-type-a-word-using-two-fingers](https://github.com/PritheevLingeswaran/leetcode/tree/master/1320-minimum-distance-to-type-a-word-using-two-fingers) |
 | [1416-restore-the-array](https://github.com/PritheevLingeswaran/leetcode/tree/master/1416-restore-the-array) |
+| [2011-final-value-of-variable-after-performing-operations](https://github.com/PritheevLingeswaran/leetcode/tree/master/2011-final-value-of-variable-after-performing-operations) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -59,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1363-largest-multiple-of-three](https://github.com/PritheevLingeswaran/leetcode/tree/master/1363-largest-multiple-of-three) |
 | [1992-find-all-groups-of-farmland](https://github.com/PritheevLingeswaran/leetcode/tree/master/1992-find-all-groups-of-farmland) |
 | [1995-count-special-quadruplets](https://github.com/PritheevLingeswaran/leetcode/tree/master/1995-count-special-quadruplets) |
+| [2011-final-value-of-variable-after-performing-operations](https://github.com/PritheevLingeswaran/leetcode/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/PritheevLingeswaran/leetcode/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Greedy
 |  |
@@ -272,4 +274,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1093-statistics-from-a-large-sample](https://github.com/PritheevLingeswaran/leetcode/tree/master/1093-statistics-from-a-large-sample) |
+## Simulation
+|  |
+| ------- |
+| [2011-final-value-of-variable-after-performing-operations](https://github.com/PritheevLingeswaran/leetcode/tree/master/2011-final-value-of-variable-after-performing-operations) |
 <!---LeetCode Topics End-->
