@@ -65,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1992-find-all-groups-of-farmland](https://github.com/PritheevLingeswaran/leetcode/tree/master/1992-find-all-groups-of-farmland) |
 | [1995-count-special-quadruplets](https://github.com/PritheevLingeswaran/leetcode/tree/master/1995-count-special-quadruplets) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/PritheevLingeswaran/leetcode/tree/master/2011-final-value-of-variable-after-performing-operations) |
+| [2032-two-out-of-three](https://github.com/PritheevLingeswaran/leetcode/tree/master/2032-two-out-of-three) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/PritheevLingeswaran/leetcode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/PritheevLingeswaran/leetcode/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Greedy
@@ -98,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1090-largest-values-from-labels](https://github.com/PritheevLingeswaran/leetcode/tree/master/1090-largest-values-from-labels) |
 | [1345-jump-game-iv](https://github.com/PritheevLingeswaran/leetcode/tree/master/1345-jump-game-iv) |
 | [1995-count-special-quadruplets](https://github.com/PritheevLingeswaran/leetcode/tree/master/1995-count-special-quadruplets) |
+| [2032-two-out-of-three](https://github.com/PritheevLingeswaran/leetcode/tree/master/2032-two-out-of-three) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -213,6 +215,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0672-bulb-switcher-ii](https://github.com/PritheevLingeswaran/leetcode/tree/master/0672-bulb-switcher-ii) |
 | [1349-maximum-students-taking-exam](https://github.com/PritheevLingeswaran/leetcode/tree/master/1349-maximum-students-taking-exam) |
+| [2032-two-out-of-three](https://github.com/PritheevLingeswaran/leetcode/tree/master/2032-two-out-of-three) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/PritheevLingeswaran/leetcode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Bitmask
 |  |
