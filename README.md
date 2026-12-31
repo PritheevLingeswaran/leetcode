@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1320-minimum-distance-to-type-a-word-using-two-fingers](https://github.com/PritheevLingeswaran/leetcode/tree/master/1320-minimum-distance-to-type-a-word-using-two-fingers) |
 | [1416-restore-the-array](https://github.com/PritheevLingeswaran/leetcode/tree/master/1416-restore-the-array) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/PritheevLingeswaran/leetcode/tree/master/2011-final-value-of-variable-after-performing-operations) |
+| [2027-minimum-moves-to-convert-string](https://github.com/PritheevLingeswaran/leetcode/tree/master/2027-minimum-moves-to-convert-string) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -76,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1090-largest-values-from-labels](https://github.com/PritheevLingeswaran/leetcode/tree/master/1090-largest-values-from-labels) |
 | [1326-minimum-number-of-taps-to-open-to-water-a-garden](https://github.com/PritheevLingeswaran/leetcode/tree/master/1326-minimum-number-of-taps-to-open-to-water-a-garden) |
 | [1363-largest-multiple-of-three](https://github.com/PritheevLingeswaran/leetcode/tree/master/1363-largest-multiple-of-three) |
+| [2027-minimum-moves-to-convert-string](https://github.com/PritheevLingeswaran/leetcode/tree/master/2027-minimum-moves-to-convert-string) |
 ## Sorting
 |  |
 | ------- |
