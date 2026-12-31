@@ -66,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1995-count-special-quadruplets](https://github.com/PritheevLingeswaran/leetcode/tree/master/1995-count-special-quadruplets) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/PritheevLingeswaran/leetcode/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2032-two-out-of-three](https://github.com/PritheevLingeswaran/leetcode/tree/master/2032-two-out-of-three) |
+| [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/PritheevLingeswaran/leetcode/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/PritheevLingeswaran/leetcode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/PritheevLingeswaran/leetcode/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Greedy
@@ -79,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1326-minimum-number-of-taps-to-open-to-water-a-garden](https://github.com/PritheevLingeswaran/leetcode/tree/master/1326-minimum-number-of-taps-to-open-to-water-a-garden) |
 | [1363-largest-multiple-of-three](https://github.com/PritheevLingeswaran/leetcode/tree/master/1363-largest-multiple-of-three) |
 | [2027-minimum-moves-to-convert-string](https://github.com/PritheevLingeswaran/leetcode/tree/master/2027-minimum-moves-to-convert-string) |
+| [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/PritheevLingeswaran/leetcode/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
 ## Sorting
 |  |
 | ------- |
@@ -88,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1090-largest-values-from-labels](https://github.com/PritheevLingeswaran/leetcode/tree/master/1090-largest-values-from-labels) |
 | [1340-jump-game-v](https://github.com/PritheevLingeswaran/leetcode/tree/master/1340-jump-game-v) |
 | [1363-largest-multiple-of-three](https://github.com/PritheevLingeswaran/leetcode/tree/master/1363-largest-multiple-of-three) |
+| [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/PritheevLingeswaran/leetcode/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
 ## Hash Table
 |  |
 | ------- |
@@ -296,4 +299,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/PritheevLingeswaran/leetcode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Counting Sort
+|  |
+| ------- |
+| [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/PritheevLingeswaran/leetcode/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
 <!---LeetCode Topics End-->
