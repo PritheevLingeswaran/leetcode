@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1416-restore-the-array](https://github.com/PritheevLingeswaran/leetcode/tree/master/1416-restore-the-array) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/PritheevLingeswaran/leetcode/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2027-minimum-moves-to-convert-string](https://github.com/PritheevLingeswaran/leetcode/tree/master/2027-minimum-moves-to-convert-string) |
+| [2047-number-of-valid-words-in-a-sentence](https://github.com/PritheevLingeswaran/leetcode/tree/master/2047-number-of-valid-words-in-a-sentence) |
 ## Dynamic Programming
 |  |
 | ------- |
