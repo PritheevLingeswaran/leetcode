@@ -153,6 +153,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/PritheevLingeswaran/leetcode/tree/master/0278-first-bad-version) |
 | [1004-max-consecutive-ones-iii](https://github.com/PritheevLingeswaran/leetcode/tree/master/1004-max-consecutive-ones-iii) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/PritheevLingeswaran/leetcode/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1027-longest-arithmetic-subsequence](https://github.com/PritheevLingeswaran/leetcode/tree/master/1027-longest-arithmetic-subsequence) |
@@ -304,4 +305,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/PritheevLingeswaran/leetcode/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/PritheevLingeswaran/leetcode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
